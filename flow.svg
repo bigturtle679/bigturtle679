@@ -1,0 +1,32 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1080" height="288" viewBox="0 0 1080 288" role="img" aria-label="Parth Mande, Data Engineering and Cloud. Open to internships in data engineering.">
+<defs>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#71cbff" opacity=".2"/></pattern>
+ <radialGradient id="sky" cx="80%" cy="48%" r="70%"><stop stop-color="#123d56"/><stop offset="1" stop-color="#081322"/></radialGradient>
+ <linearGradient id="ice"><stop stop-color="#3de6ef"/><stop offset="1" stop-color="#4592ff"/></linearGradient>
+ <path id="tile" d="M-117 0 0-60 117 0 0 60Z"/>
+ <path id="wires" d="M550 67H630L779 143H934L1040 89H1100M505 225H616L775 144H930L1040 200H1100M592 144H1100"/>
+ <style>.pulse{animation:flow 5s linear infinite}@keyframes flow{to{stroke-dashoffset:-354}}@media(prefers-reduced-motion:reduce){.pulse{animation:none}}</style>
+</defs>
+<rect width="1080" height="288" fill="url(#sky)" rx="20"/>
+<rect width="1080" height="288" fill="url(#grid)" rx="20"/>
+<g fill="none" stroke-linecap="round">
+ <use xlink:href="#wires" stroke="#236287" stroke-width="2"/>
+ <use xlink:href="#wires" class="pulse" stroke="url(#ice)" stroke-width="4" stroke-dasharray="13 164"/>
+</g>
+<g fill="#64e9ff"><circle cx="550" cy="67" r="5"/><circle cx="505" cy="225" r="5"/><circle cx="592" cy="144" r="5"/></g>
+<g transform="translate(838 108)" stroke-width="2.5">
+ <use xlink:href="#tile" y="78" fill="#0c254e" stroke="#397ce4"/>
+ <use xlink:href="#tile" y="52" fill="#103b61" stroke="#41aeff"/>
+ <use xlink:href="#tile" y="26" fill="#0c5367" stroke="#22e2eb"/>
+ <use xlink:href="#tile" fill="#092e43" stroke="#5ff7d1"/>
+ <g transform="rotate(-18) scale(1 .8)" fill="#5ff7d1">
+  <path d="M-21-20Q-46-44-41-18L-30-9M-21 20Q-46 44-41 18L-30 9M12-21Q21-56 39-37L26-12M12 21Q21 56 39 37L26 12M-28-5L-46 0-28 5"/>
+  <ellipse cx="42" rx="14" ry="11"/><circle cx="47" cy="-3" r="2" fill="#092e43"/>
+  <ellipse rx="32" ry="25"/><path d="M-15 0-8-13H8L15 0 8 13H-8ZM-15 0H-32M15 0H32M8 13 16 23M8-13 16-23M-8 13-16 23M-8-13-16-23" fill="none" stroke="#092e43" stroke-width="3"/>
+ </g>
+</g>
+<g font-family="Consolas,monospace" font-size="18" letter-spacing="2" fill="#6feeda">
+<text x="52" y="62">DATA ENGINEERING / CLOUD</text>
+<text x="52" y="154" fill="#f4f9ff" font-family="Arial,sans-serif" font-weight="700" letter-spacing="-3" font-size="78">Parth Mande</text>
+<circle cx="61" cy="219" r="7" fill="#49e9a6"/><text x="83" y="225" fill="#dbedff" letter-spacing="0" font-size="21">Open to internships</text>
+</g></svg>
