@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 148" width="960" height="148" font-family="Arial,sans-serif" fill="#e3efff">
+<rect width="960" height="148" rx="16" fill="#0b192b"/>
+<text x="30" y="43" font-size="24" font-weight="bold">13 public projects</text>
+<text x="928" y="43" text-anchor="end" font-size="19" fill="#a6bed8">By primary language</text>
+<rect x="30" y="68" width="273.9230769230769" height="15" rx="4" fill="#47e3d2"/>
+<text x="30" y="120" font-size="19" fill="#47e3d2">TypeScript · 4</text>
+<rect x="306.9230769230769" y="68" width="273.9230769230769" height="15" rx="4" fill="#5caaff"/>
+<text x="255" y="120" font-size="19" fill="#5caaff">JavaScript · 4</text>
+<rect x="583.8461538461538" y="68" width="204.69230769230768" height="15" rx="4" fill="#bb9aff"/>
+<text x="480" y="120" font-size="19" fill="#bb9aff">Python · 3</text>
+<rect x="791.5384615384614" y="68" width="135.46153846153845" height="15" rx="4" fill="#91a6bd"/>
+<text x="705" y="120" font-size="19" fill="#91a6bd">Other · 2</text>
+</svg>

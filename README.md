@@ -33,7 +33,15 @@ I’m **Cloud Co-Lead at GDG** and **Joint Secretary at ACES**. I helped organiz
 ## Public activity
 
 <!-- metrics:start -->
-[See my latest public work](https://github.com/bigturtle679?tab=repositories)
+![Primary languages across public projects](activity.svg)
+
+| Latest pushes | Date (UTC) |
+| --- | ---: |
+| [DataSentinel](https://github.com/bigturtle679/DataSentinel) | 2026-12-21 |
+| [impactlens](https://github.com/bigturtle679/impactlens) | 2026-12-20 |
+| [Neuroscope3D](https://github.com/bigturtle679/Neuroscope3D) | 2026-10-17 |
+
+Updated 2026-12-21 UTC · Excludes forks, archived repositories and this profile.
 <!-- metrics:end -->
 
 [How this dashboard works](https://github.com/bigturtle679/bigturtle679/blob/main/refresh.py) · [Refresh history](https://github.com/bigturtle679/bigturtle679/actions)
