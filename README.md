@@ -8,7 +8,7 @@ I’m a Computer Engineering student at **Dr. D. Y. Patil Institute of Technolog
 
 | [Meridian](https://github.com/bigturtle679/E-Commerce_DataAnalytics_Platform) | [DataSentinel](https://github.com/bigturtle679/DataSentinel) |
 | :--- | :--- |
-| [![Meridian pipeline monitoring dashboard](https://raw.githubusercontent.com/bigturtle679/E-Commerce_DataAnalytics_Platform/main/docs/assets/pipeline.png)](https://github.com/bigturtle679/E-Commerce_DataAnalytics_Platform#architecture) | [![DataSentinel schema impact report](https://raw.githubusercontent.com/bigturtle679/DataSentinel/main/docs/screenshots/report.png)](https://github.com/bigturtle679/DataSentinel#try-it-locally) |
+| [![Meridian monthly revenue and order volume](https://raw.githubusercontent.com/bigturtle679/E-Commerce_DataAnalytics_Platform/main/docs/assets/analytics.png)](https://github.com/bigturtle679/E-Commerce_DataAnalytics_Platform#dashboard) | [![DataSentinel schema impact report](https://raw.githubusercontent.com/bigturtle679/DataSentinel/main/docs/screenshots/report.png)](https://github.com/bigturtle679/DataSentinel#try-it-locally) |
 | **From orders to analytics.** I combined 1.5M+ rows of Brazilian e-commerce data with geographic and exchange-rate data, then modeled five dimensions and two fact tables. | **What breaks if a column changes?** I built a tool that compares PostgreSQL schemas, flags affected queries and checks data contracts. It also tracks late and failed jobs. |
 | `Airflow` `dbt` `PostgreSQL` · [CI runs](https://github.com/bigturtle679/E-Commerce_DataAnalytics_Platform/actions) | `SQL` `TypeScript` `MongoDB` · [Sample report](https://github.com/bigturtle679/DataSentinel/blob/main/docs/screenshots/report.png) |
 
