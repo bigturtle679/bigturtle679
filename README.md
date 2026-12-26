@@ -15,6 +15,8 @@ I’m a Computer Engineering student at **Dr. D. Y. Patil Institute of Technolog
 **[NeuroScope 3D](https://github.com/bigturtle679/Neuroscope3D) · First place, Kurukshetra national hackathon**  
 My team built a research demo for visualizing brain tumor segmentation in 3D. I combined predictions from two models, implemented sliding-window inference and connected the inference service to the viewer.
 
+[![NeuroScope 3D showing a BraTS 2021 tumor segmentation alongside three linked MRI slices and volume measurements](https://raw.githubusercontent.com/bigturtle679/Neuroscope3D/main/docs/screenshots/viewer.png)](https://github.com/bigturtle679/Neuroscope3D#screenshots)
+
 **[ImpactLens](https://github.com/bigturtle679/impactlens) · Developer tools**  
 I built an interactive map of JavaScript and TypeScript imports. [Load the demo](https://impactlens-parth.onrender.com/) and select a shared service to trace its consumers and spot circular dependencies.
 
